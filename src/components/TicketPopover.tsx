@@ -58,7 +58,7 @@ export const TicketPopover: React.FC<TicketPopoverProps> = ({ isOpen, onClose })
             type="button"
             onClick={onClose}
             aria-label="예매 팝오버 닫기"
-            className="p-1 text-[#D1D5DB] hover:text-[#00FF66] transition-colors cursor-pointer shrink-0"
+            className="cdf-popover-close-btn inline-flex items-center justify-center p-1 text-[#D1D5DB] hover:text-[#00FF66] transition-colors cursor-pointer shrink-0"
           >
             <X className="w-4 h-4" />
           </button>
@@ -71,7 +71,7 @@ export const TicketPopover: React.FC<TicketPopoverProps> = ({ isOpen, onClose })
             role="tab"
             aria-selected={activeTab === 'general'}
             onClick={() => setActiveTab('general')}
-            className={`cdf-nowrap-token py-2.5 text-[13px] font-bold transition-colors cursor-pointer ${
+            className={`cdf-popover-tab-btn cdf-nowrap-token py-2.5 text-[13px] font-bold transition-colors cursor-pointer ${
               activeTab === 'general'
                 ? 'bg-[#00FF66] text-[#080A0C]'
                 : 'bg-[#10141A] text-[#D1D5DB] hover:text-[#FFFFFF]'
@@ -84,7 +84,7 @@ export const TicketPopover: React.FC<TicketPopoverProps> = ({ isOpen, onClose })
             role="tab"
             aria-selected={activeTab === 'group'}
             onClick={() => setActiveTab('group')}
-            className={`cdf-nowrap-token py-2.5 text-[13px] font-bold transition-colors cursor-pointer ${
+            className={`cdf-popover-tab-btn cdf-nowrap-token py-2.5 text-[13px] font-bold transition-colors cursor-pointer ${
               activeTab === 'group'
                 ? 'bg-[#00FF66] text-[#080A0C]'
                 : 'bg-[#10141A] text-[#D1D5DB] hover:text-[#FFFFFF]'
@@ -152,7 +152,7 @@ export const TicketPopover: React.FC<TicketPopoverProps> = ({ isOpen, onClose })
                       type="button"
                       onClick={() => handleCopy('subject', FESTIVAL_INFO.groupMailSubjectFormat)}
                       aria-label="메일 제목 양식 복사"
-                      className="cdf-nowrap-token shrink-0 inline-flex items-center gap-1 px-2 py-1 text-[11px] font-bold border border-[rgba(255,255,255,0.16)] hover:border-[#00FF66] text-[#D1D5DB] hover:text-[#00FF66] cursor-pointer transition-colors"
+                      className="cdf-copy-btn cdf-nowrap-token shrink-0 inline-flex items-center gap-1 px-2 py-1 text-[11px] font-bold border border-[rgba(255,255,255,0.16)] hover:border-[#00FF66] text-[#D1D5DB] hover:text-[#00FF66] cursor-pointer transition-colors"
                     >
                       {copiedKey === 'subject' ? (
                         <>
@@ -180,7 +180,7 @@ export const TicketPopover: React.FC<TicketPopoverProps> = ({ isOpen, onClose })
                       type="button"
                       onClick={() => handleCopy('fields', FESTIVAL_INFO.groupRequiredFields)}
                       aria-label="필수 기재 항목 복사"
-                      className="cdf-nowrap-token shrink-0 inline-flex items-center gap-1 px-2 py-1 text-[11px] font-bold border border-[rgba(255,255,255,0.16)] hover:border-[#00FF66] text-[#D1D5DB] hover:text-[#00FF66] cursor-pointer transition-colors"
+                      className="cdf-copy-btn cdf-nowrap-token shrink-0 inline-flex items-center gap-1 px-2 py-1 text-[11px] font-bold border border-[rgba(255,255,255,0.16)] hover:border-[#00FF66] text-[#D1D5DB] hover:text-[#00FF66] cursor-pointer transition-colors"
                     >
                       {copiedKey === 'fields' ? (
                         <>
@@ -208,7 +208,7 @@ export const TicketPopover: React.FC<TicketPopoverProps> = ({ isOpen, onClose })
                       type="button"
                       onClick={() => handleCopy('email', FESTIVAL_INFO.contactEmail)}
                       aria-label="문의 메일 주소 복사"
-                      className="cdf-nowrap-token shrink-0 inline-flex items-center gap-1 px-2 py-1 text-[11px] font-bold border border-[rgba(255,255,255,0.16)] hover:border-[#00FF66] text-[#D1D5DB] hover:text-[#00FF66] cursor-pointer transition-colors"
+                      className="cdf-copy-btn cdf-nowrap-token shrink-0 inline-flex items-center gap-1 px-2 py-1 text-[11px] font-bold border border-[rgba(255,255,255,0.16)] hover:border-[#00FF66] text-[#D1D5DB] hover:text-[#00FF66] cursor-pointer transition-colors"
                     >
                       {copiedKey === 'email' ? (
                         <>

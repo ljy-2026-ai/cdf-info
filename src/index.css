@@ -228,8 +228,8 @@
 
   /* Footer & Back-To-Top Desktop */
   .cdf-footer {
-    padding-top: 48px;
-    padding-bottom: 88px;
+    padding-top: 24px;
+    padding-bottom: 28px;
   }
 
   .cdf-footer-bottom-row {
@@ -622,12 +622,89 @@
 
   /* Footer Portrait */
   .cdf-footer {
-    padding-top: 40px;
-    padding-bottom: 96px;
+    padding-top: 20px;
+    padding-bottom: 28px;
   }
 
   .cdf-footer-bottom-row {
     padding-right: 64px;
+  }
+}
+
+/* Mobile touch targets >= 44px x 44px (all phones max-width: 767px) */
+@media (max-width: 767px) {
+  .cdf-back-to-top {
+    width: 48px;
+    height: 48px;
+    min-width: 48px;
+    min-height: 48px;
+  }
+
+  .cdf-tab-btn {
+    min-width: 44px;
+    min-height: 44px;
+    height: 44px;
+  }
+
+  .cdf-info-header-btn {
+    min-height: 44px;
+  }
+
+  .cdf-mobile-hamburger {
+    min-width: 44px;
+    min-height: 44px;
+  }
+
+  .cdf-nav-ticket-btn {
+    min-width: 44px;
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .cdf-brand-logo {
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+  }
+
+  .cdf-mobile-drawer button {
+    min-height: 44px;
+  }
+
+  .cdf-popover-close-btn {
+    min-width: 44px;
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .cdf-popover-tab-btn {
+    min-height: 44px;
+  }
+
+  .cdf-copy-btn {
+    min-width: 44px;
+    min-height: 44px;
+    justify-content: center;
+    padding: 0 12px;
+  }
+
+  .cdf-footer-nav-btn {
+    min-width: 44px;
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 6px;
+  }
+
+  .cdf-footer-link {
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
   }
 }
 
@@ -636,6 +713,9 @@
   .cdf-tab-btn {
     padding: 0 11px;
     font-size: 11px !important;
+    min-width: 44px;
+    min-height: 44px;
+    height: 44px;
   }
 }
 
@@ -871,8 +951,8 @@
 
   /* Footer Tablet Portrait */
   .cdf-footer {
-    padding-top: 40px;
-    padding-bottom: 92px;
+    padding-top: 24px;
+    padding-bottom: 28px;
   }
 
   .cdf-footer-bottom-row {
@@ -1062,8 +1142,8 @@
 
   /* Footer Landscape */
   .cdf-footer {
-    padding-top: 36px;
-    padding-bottom: 96px;
+    padding-top: 20px;
+    padding-bottom: 28px;
   }
 
   .cdf-footer-bottom-row {

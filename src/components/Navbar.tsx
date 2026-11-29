@@ -17,6 +17,7 @@ const NAV_ITEMS: { id: PageView; label: string }[] = [
   { id: 'contents', label: 'Contents' },
   { id: 'info', label: 'Info' },
   { id: 'md', label: 'MD' },
+  { id: 'credits', label: 'Credits' },
 ];
 
 export const Navbar: React.FC<NavbarProps> = ({
@@ -35,15 +36,6 @@ export const Navbar: React.FC<NavbarProps> = ({
     setMobileMenuOpen(false);
     onSetTicketOpen(false);
     window.scrollTo(0, 0);
-  };
-
-  const handleScrollToCredits = () => {
-    setMobileMenuOpen(false);
-    onSetTicketOpen(false);
-    const creditsEl = document.getElementById('about-credits');
-    if (creditsEl) {
-      creditsEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    }
   };
 
   // Close ticket popover when clicking/tapping outside wrapper
@@ -130,13 +122,6 @@ export const Navbar: React.FC<NavbarProps> = ({
               </button>
             );
           })}
-          <button
-            type="button"
-            onClick={handleScrollToCredits}
-            className="whitespace-nowrap shrink-0 py-1.5 border-b-2 border-transparent text-[#D1D5DB] hover:text-[#00FF66] transition-colors cursor-pointer"
-          >
-            Credits
-          </button>
         </nav>
 
         {/* Right: Ticket Popover Wrapper + Mobile Hamburger */}
@@ -208,13 +193,6 @@ export const Navbar: React.FC<NavbarProps> = ({
               </button>
             );
           })}
-          <button
-            type="button"
-            onClick={handleScrollToCredits}
-            className="w-full text-left py-3 px-2 text-[15px] text-[#D1D5DB] hover:text-[#00FF66] flex items-center justify-between cursor-pointer transition-colors"
-          >
-            <span>Credits</span>
-          </button>
         </nav>
       )}
     </header>

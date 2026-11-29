@@ -11,6 +11,7 @@ import { TimetableSection } from './components/TimetableSection';
 import { ContentsSection } from './components/ContentsSection';
 import { InfoSection } from './components/InfoSection';
 import { MdSection } from './components/MdSection';
+import { CreditsSection } from './components/CreditsSection';
 import { Footer } from './components/Footer';
 import { BackToTop } from './components/BackToTop';
 import { PageView } from './data/festivalData';
@@ -48,6 +49,8 @@ export default function App() {
         return <InfoSection />;
       case 'md':
         return <MdSection />;
+      case 'credits':
+        return <CreditsSection />;
       default:
         return (
           <HeroSection

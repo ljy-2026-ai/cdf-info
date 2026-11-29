@@ -1,4 +1,4 @@
-export type PageView = 'home' | 'lineup' | 'timetable' | 'contents' | 'info' | 'md';
+export type PageView = 'home' | 'lineup' | 'timetable' | 'contents' | 'info' | 'md' | 'credits';
 
 export interface Artist {
   id: string;
