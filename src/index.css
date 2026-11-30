@@ -702,6 +702,7 @@
   }
 
   .cdf-footer-link {
+    min-width: 44px;
     min-height: 44px;
     display: inline-flex;
     align-items: center;
