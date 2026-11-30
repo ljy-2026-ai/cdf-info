@@ -16,7 +16,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
             rel="noopener noreferrer"
             className="cdf-footer-link inline-flex items-center text-[#D1D5DB] hover:text-[#00FF66] underline underline-offset-2 transition-colors cdf-break-anywhere"
           >
-            일산 KINTEX 제1전시장 7, 8, 9홀 (네이버 지도 ↗)
+            일산 KINTEX 제2전시장 7, 8, 9홀 (네이버 지도 ↗)
           </a>
           <a
             href={FESTIVAL_INFO.instagramUrl}

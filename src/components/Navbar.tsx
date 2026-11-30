@@ -14,6 +14,7 @@ const NAV_ITEMS: { id: PageView; label: string }[] = [
   { id: 'home', label: 'Home' },
   { id: 'lineup', label: 'Lineup' },
   { id: 'timetable', label: 'Time Table' },
+  { id: 'sitemap', label: 'Site Map' },
   { id: 'contents', label: 'Contents' },
   { id: 'info', label: 'Info' },
   { id: 'md', label: 'MD' },

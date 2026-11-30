@@ -961,15 +961,20 @@
   }
 }
 
-/* Narrow tablet portrait nav tightening (768px - 835px) */
-@media (min-width: 768px) and (max-width: 835px) and (orientation: portrait) {
+/* Narrow tablet portrait nav tightening (768px - 900px) */
+@media (min-width: 768px) and (max-width: 900px) and (orientation: portrait) {
   .cdf-brand-logo {
-    font-size: 12px;
+    font-size: 11.5px;
   }
 
   .cdf-desktop-nav {
-    gap: 9px;
-    font-size: 12.5px;
+    gap: 8px;
+    font-size: 12px;
+  }
+
+  .cdf-nav-ticket-btn {
+    font-size: 12px;
+    padding: 6px 10px;
   }
 }
 

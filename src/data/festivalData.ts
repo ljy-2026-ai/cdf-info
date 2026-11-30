@@ -1,4 +1,4 @@
-export type PageView = 'home' | 'lineup' | 'timetable' | 'contents' | 'info' | 'md' | 'credits';
+export type PageView = 'home' | 'lineup' | 'timetable' | 'sitemap' | 'contents' | 'info' | 'md' | 'credits';
 
 export interface Artist {
   id: string;
@@ -61,10 +61,10 @@ export const FESTIVAL_INFO = {
   midnightDateTime: '2027-01-01T00:00:00+09:00',
   endTime: '2027. 01. 01 05:00',
   scheduleSummary: '2026. 12. 31 (THU) 13:30 - 익일 05:00 | KINTEX HALL 7, 8, 9',
-  venue: '일산 KINTEX 제1전시장 7, 8, 9홀',
+  venue: '일산 KINTEX 제2전시장 7, 8, 9홀',
   venueEng: 'KINTEX HALL 7, 8, 9',
-  venueAddress: '경기도 고양시 일산서구 킨텍스로 217-60 킨텍스 제1전시장 7, 8, 9홀',
-  mapUrl: 'https://map.naver.com/p/search/%ED%82%A8%ED%85%8D%EC%8A%A4%20%EC%A0%9C1%EC%A0%84%EC%8B%9C%EC%9E%A5',
+  venueAddress: '경기도 고양시 일산서구 킨텍스로 217-60 킨텍스 제2전시장 7, 8, 9홀',
+  mapUrl: 'https://map.naver.com/p/search/%ED%82%A8%ED%85%8D%EC%8A%A4%20%EC%A0%9C2%EC%A0%84%EC%8B%9C%EC%9E%A5',
   organizer: '민트페이퍼 (Mint Paper) / 엠피엠지 (MPMG)',
   instagramUrl: 'https://www.instagram.com/countdownfantasy/',
   contactEmail: 'mintpaper@mpmg.co.kr',

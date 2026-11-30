@@ -8,6 +8,7 @@ import { Navbar } from './components/Navbar';
 import { HeroSection } from './components/HeroSection';
 import { LineupSection } from './components/LineupSection';
 import { TimetableSection } from './components/TimetableSection';
+import { SiteMapSection } from './components/SiteMapSection';
 import { ContentsSection } from './components/ContentsSection';
 import { InfoSection } from './components/InfoSection';
 import { MdSection } from './components/MdSection';
@@ -43,6 +44,8 @@ export default function App() {
         return <LineupSection />;
       case 'timetable':
         return <TimetableSection />;
+      case 'sitemap':
+        return <SiteMapSection />;
       case 'contents':
         return <ContentsSection />;
       case 'info':
